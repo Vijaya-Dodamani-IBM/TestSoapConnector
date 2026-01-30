@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">webServiceDescriptor</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">project:new_wsd</value>
+  <value name="node_pkg">TestSoapConnector</value>
+  <value name="is_public">false</value>
+  <Boolean name="inbound">false</Boolean>
+  <Boolean name="WSICompliant">false</Boolean>
+  <value name="SOAPProtocol">SOAP 1.2 Protocol</value>
+  <value name="targetNamespace">http://www.dataaccess.com/webservicesserver/</value>
+  <Boolean name="attachmentEnabled">false</Boolean>
+  <number name="mtomThreshold" type="Integer">0</number>
+  <array name="externalWSDLSources" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="contextURI">http://localhost:5555/</value>
+      <value name="locationURI">project.new_wsd?wsdl=wsdl0</value>
+      <byte name="source">
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxkZWZpbml0aW9ucyB4bWxucz0iaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3NkbC8iIHhtbG5zOnhzPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYSIgeG1sbnM6c29hcD0iaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3NkbC9zb2FwLyIgeG1sbnM6c29hcDEyPSJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93c2RsL3NvYXAxMi8iIHhtbG5zOnRucz0iaHR0cDovL3d3dy5kYXRhYWNjZXNzLmNvbS93ZWJzZXJ2aWNlc3NlcnZlci8iIG5hbWU9Ik51bWJlckNvbnZlcnNpb24iIHRhcmdldE5hbWVzcGFjZT0iaHR0cDovL3d3dy5kYXRhYWNjZXNzLmNvbS93ZWJzZXJ2aWNlc3NlcnZlci8iPg0KICA8dHlwZXM+DQogICAgPHhzOnNjaGVtYSBlbGVtZW50Rm9ybURlZmF1bHQ9InF1YWxpZmllZCIgdGFyZ2V0TmFtZXNwYWNlPSJodHRwOi8vd3d3LmRhdGFhY2Nlc3MuY29tL3dlYnNlcnZpY2Vzc2VydmVyLyI+DQogICAgICA8eHM6ZWxlbWVudCBuYW1lPSJOdW1iZXJUb1dvcmRzIj4NCiAgICAgICAgPHhzOmNvbXBsZXhUeXBlPg0KICAgICAgICAgIDx4czpzZXF1ZW5jZT4NCiAgICAgICAgICAgIDx4czplbGVtZW50IG5hbWU9InViaU51bSIgdHlwZT0ieHM6dW5zaWduZWRMb25nIi8+DQogICAgICAgICAgPC94czpzZXF1ZW5jZT4NCiAgICAgICAgPC94czpjb21wbGV4VHlwZT4NCiAgICAgIDwveHM6ZWxlbWVudD4NCiAgICAgIDx4czplbGVtZW50IG5hbWU9Ik51bWJlclRvV29yZHNSZXNwb25zZSI+DQogICAgICAgIDx4czpjb21wbGV4VHlwZT4NCiAgICAgICAgICA8eHM6c2VxdWVuY2U+DQogICAgICAgICAgICA8eHM6ZWxlbWVudCBuYW1lPSJOdW1iZXJUb1dvcmRzUmVzdWx0IiB0eXBlPSJ4czpzdHJpbmciLz4NCiAgICAgICAgICA8L3hzOnNlcXVlbmNlPg0KICAgICAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICAgICAgPC94czplbGVtZW50Pg0KICAgICAgPHhzOmVsZW1lbnQgbmFtZT0iTnVtYmVyVG9Eb2xsYXJzIj4NCiAgICAgICAgPHhzOmNvbXBsZXhUeXBlPg0KICAgICAgICAgIDx4czpzZXF1ZW5jZT4NCiAgICAgICAgICAgIDx4czplbGVtZW50IG5hbWU9ImROdW0iIHR5cGU9InhzOmRlY2ltYWwiLz4NCiAgICAgICAgICA8L3hzOnNlcXVlbmNlPg0KICAgICAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICAgICAgPC94czplbGVtZW50Pg0KICAgICAgPHhzOmVsZW1lbnQgbmFtZT0iTnVtYmVyVG9Eb2xsYXJzUmVzcG9uc2UiPg0KICAgICAgICA8eHM6Y29tcGxleFR5cGU+DQogICAgICAgICAgPHhzOnNlcXVlbmNlPg0KICAgICAgICAgICAgPHhzOmVsZW1lbnQgbmFtZT0iTnVtYmVyVG9Eb2xsYXJzUmVzdWx0IiB0eXBlPSJ4czpzdHJpbmciLz4NCiAgICAgICAgICA8L3hzOnNlcXVlbmNlPg0KICAgICAgICA8L3hzOmNvbXBsZXhUeXBlPg0KICAgICAgPC94czplbGVtZW50Pg0KICAgIDwveHM6c2NoZW1hPg0KICA8L3R5cGVzPg0KICA8bWVzc2FnZSBuYW1lPSJOdW1iZXJUb1dvcmRzU29hcFJlcXVlc3QiPg0KICAgIDxwYXJ0IG5hbWU9InBhcmFtZXRlcnMiIGVsZW1lbnQ9InRuczpOdW1iZXJUb1dvcmRzIi8+DQogIDwvbWVzc2FnZT4NCiAgPG1lc3NhZ2UgbmFtZT0iTnVtYmVyVG9Xb3Jkc1NvYXBSZXNwb25zZSI+DQogICAgPHBhcnQgbmFtZT0icGFyYW1ldGVycyIgZWxlbWVudD0idG5zOk51bWJlclRvV29yZHNSZXNwb25zZSIvPg0KICA8L21lc3NhZ2U+DQogIDxtZXNzYWdlIG5hbWU9Ik51bWJlclRvRG9sbGFyc1NvYXBSZXF1ZXN0Ij4NCiAgICA8cGFydCBuYW1lPSJwYXJhbWV0ZXJzIiBlbGVtZW50PSJ0bnM6TnVtYmVyVG9Eb2xsYXJzIi8+DQogIDwvbWVzc2FnZT4NCiAgPG1lc3NhZ2UgbmFtZT0iTnVtYmVyVG9Eb2xsYXJzU29hcFJlc3BvbnNlIj4NCiAgICA8cGFydCBuYW1lPSJwYXJhbWV0ZXJzIiBlbGVtZW50PSJ0bnM6TnVtYmVyVG9Eb2xsYXJzUmVzcG9uc2UiLz4NCiAgPC9tZXNzYWdlPg0KICA8cG9ydFR5cGUgbmFtZT0iTnVtYmVyQ29udmVyc2lvblNvYXBUeXBlIj4NCiAgICA8b3BlcmF0aW9uIG5hbWU9Ik51bWJlclRvV29yZHMiPg0KICAgICAgPGRvY3VtZW50YXRpb24+UmV0dXJucyB0aGUgd29yZCBjb3JyZXNwb25kaW5nIHRvIHRoZSBwb3NpdGl2ZSBudW1iZXIgcGFzc2VkIGFzIHBhcmFtZXRlci4gTGltaXRlZCB0byBxdWFkcmlsbGlvbnMuPC9kb2N1bWVudGF0aW9uPg0KICAgICAgPGlucHV0IG1lc3NhZ2U9InRuczpOdW1iZXJUb1dvcmRzU29hcFJlcXVlc3QiLz4NCiAgICAgIDxvdXRwdXQgbWVzc2FnZT0idG5zOk51bWJlclRvV29yZHNTb2FwUmVzcG9uc2UiLz4NCiAgICA8L29wZXJhdGlvbj4NCiAgICA8b3BlcmF0aW9uIG5hbWU9Ik51bWJlclRvRG9sbGFycyI+DQogICAgICA8ZG9jdW1lbnRhdGlvbj5SZXR1cm5zIHRoZSBub24temVybyBkb2xsYXIgYW1vdW50IG9mIHRoZSBwYXNzZWQgbnVtYmVyLjwvZG9jdW1lbnRhdGlvbj4NCiAgICAgIDxpbnB1dCBtZXNzYWdlPSJ0bnM6TnVtYmVyVG9Eb2xsYXJzU29hcFJlcXVlc3QiLz4NCiAgICAgIDxvdXRwdXQgbWVzc2FnZT0idG5zOk51bWJlclRvRG9sbGFyc1NvYXBSZXNwb25zZSIvPg0KICAgIDwvb3BlcmF0aW9uPg0KICA8L3BvcnRUeXBlPg0KICA8YmluZGluZyBuYW1lPSJOdW1iZXJDb252ZXJzaW9uU29hcEJpbmRpbmciIHR5cGU9InRuczpOdW1iZXJDb252ZXJzaW9uU29hcFR5cGUiPg0KICAgIDxzb2FwOmJpbmRpbmcgc3R5bGU9ImRvY3VtZW50IiB0cmFuc3BvcnQ9Imh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3NvYXAvaHR0cCIvPg0KICAgIDxvcGVyYXRpb24gbmFtZT0iTnVtYmVyVG9Xb3JkcyI+DQogICAgICA8c29hcDpvcGVyYXRpb24gc29hcEFjdGlvbj0iIiBzdHlsZT0iZG9jdW1lbnQiLz4NCiAgICAgIDxpbnB1dD4NCiAgICAgICAgPHNvYXA6Ym9keSB1c2U9ImxpdGVyYWwiLz4NCiAgICAgIDwvaW5wdXQ+DQogICAgICA8b3V0cHV0Pg0KICAgICAgICA8c29hcDpib2R5IHVzZT0ibGl0ZXJhbCIvPg0KICAgICAgPC9vdXRwdXQ+DQogICAgPC9vcGVyYXRpb24+DQogICAgPG9wZXJhdGlvbiBuYW1lPSJOdW1iZXJUb0RvbGxhcnMiPg0KICAgICAgPHNvYXA6b3BlcmF0aW9uIHNvYXBBY3Rpb249IiIgc3R5bGU9ImRvY3VtZW50Ii8+DQogICAgICA8aW5wdXQ+DQogICAgICAgIDxzb2FwOmJvZHkgdXNlPSJsaXRlcmFsIi8+DQogICAgICA8L2lucHV0Pg0KICAgICAgPG91dHB1dD4NCiAgICAgICAgPHNvYXA6Ym9keSB1c2U9ImxpdGVyYWwiLz4NCiAgICAgIDwvb3V0cHV0Pg0KICAgIDwvb3BlcmF0aW9uPg0KICA8L2JpbmRpbmc+DQogIDxiaW5kaW5nIG5hbWU9Ik51bWJlckNvbnZlcnNpb25Tb2FwQmluZGluZzEyIiB0eXBlPSJ0bnM6TnVtYmVyQ29udmVyc2lvblNvYXBUeXBlIj4NCiAgICA8c29hcDEyOmJpbmRpbmcgc3R5bGU9ImRvY3VtZW50IiB0cmFuc3BvcnQ9Imh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3NvYXAvaHR0cCIvPg0KICAgIDxvcGVyYXRpb24gbmFtZT0iTnVtYmVyVG9Xb3JkcyI+DQogICAgICA8c29hcDEyOm9wZXJhdGlvbiBzb2FwQWN0aW9uPSIiIHN0eWxlPSJkb2N1bWVudCIvPg0KICAgICAgPGlucHV0Pg0KICAgICAgICA8c29hcDEyOmJvZHkgdXNlPSJsaXRlcmFsIi8+DQogICAgICA8L2lucHV0Pg0KICAgICAgPG91dHB1dD4NCiAgICAgICAgPHNvYXAxMjpib2R5IHVzZT0ibGl0ZXJhbCIvPg0KICAgICAgPC9vdXRwdXQ+DQogICAgPC9vcGVyYXRpb24+DQogICAgPG9wZXJhdGlvbiBuYW1lPSJOdW1iZXJUb0RvbGxhcnMiPg0KICAgICAgPHNvYXAxMjpvcGVyYXRpb24gc29hcEFjdGlvbj0iIiBzdHlsZT0iZG9jdW1lbnQiLz4NCiAgICAgIDxpbnB1dD4NCiAgICAgICAgPHNvYXAxMjpib2R5IHVzZT0ibGl0ZXJhbCIvPg0KICAgICAgPC9pbnB1dD4NCiAgICAgIDxvdXRwdXQ+DQogICAgICAgIDxzb2FwMTI6Ym9keSB1c2U9ImxpdGVyYWwiLz4NCiAgICAgIDwvb3V0cHV0Pg0KICAgIDwvb3BlcmF0aW9uPg0KICA8L2JpbmRpbmc+DQogIDxzZXJ2aWNlIG5hbWU9Ik51bWJlckNvbnZlcnNpb24iPg0KICAgIDxkb2N1bWVudGF0aW9uPlRoZSBOdW1iZXIgQ29udmVyc2lvbiBXZWIgU2VydmljZSwgaW1wbGVtZW50ZWQgd2l0aCBWaXN1YWwgRGF0YUZsZXgsIHByb3ZpZGVzIGZ1bmN0aW9ucyB0aGF0IGNvbnZlcnQgbnVtYmVycyBpbnRvIHdvcmRzIG9yIGRvbGxhciBhbW91bnRzLjwvZG9jdW1lbnRhdGlvbj4NCiAgICA8cG9ydCBuYW1lPSJOdW1iZXJDb252ZXJzaW9uU29hcCIgYmluZGluZz0idG5zOk51bWJlckNvbnZlcnNpb25Tb2FwQmluZGluZyI+DQogICAgICA8c29hcDphZGRyZXNzIGxvY2F0aW9uPSJodHRwczovL3d3dy5kYXRhYWNjZXNzLmNvbS93ZWJzZXJ2aWNlc3NlcnZlci9OdW1iZXJDb252ZXJzaW9uLndzbyIvPg0KICAgIDwvcG9ydD4NCiAgICA8cG9ydCBuYW1lPSJOdW1iZXJDb252ZXJzaW9uU29hcDEyIiBiaW5kaW5nPSJ0bnM6TnVtYmVyQ29udmVyc2lvblNvYXBCaW5kaW5nMTIiPg0KICAgICAgPHNvYXAxMjphZGRyZXNzIGxvY2F0aW9uPSJodHRwczovL3d3dy5kYXRhYWNjZXNzLmNvbS93ZWJzZXJ2aWNlc3NlcnZlci9OdW1iZXJDb252ZXJzaW9uLndzbyIvPg0KICAgIDwvcG9ydD4NCiAgPC9zZXJ2aWNlPg0KPC9kZWZpbml0aW9ucz4NCg==      </byte>
+      <number name="type" type="Integer">1</number>
+    </record>
+  </array>
+  <value name="externalWSDLURL">https://www.dataaccess.com/webservicesserver/NumberConversion.wso?WSDL</value>
+  <value name="WSDLURL">http://IBM-19FVG24:5555/ws/project:new_wsd?WSDL</value>
+  <value name="definitionName">NumberConversion</value>
+  <value name="version">V_12_1</value>
+  <value name="schemaDomain">ae9f2865430c459aae6bbe87d03e0372</value>
+  <Boolean name="rawArray">true</Boolean>
+  <array name="handlerList" type="record" depth="1">
+  </array>
+  <array name="binderList" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="binderName">NumberConversionSoapBinding</value>
+      <value name="portAddress">https://www.dataaccess.com/webservicesserver/NumberConversion.wso</value>
+      <value name="bindingName">NumberConversionSoapBinding</value>
+      <value name="bindingStyle">document</value>
+      <value name="bindingUse">literal</value>
+      <value name="bindingType">SOAP</value>
+      <value name="portName">NumberConversionSoap</value>
+      <value name="portTypeName">NumberConversionSoapType</value>
+      <value name="bindingTransport">http://schemas.xmlsoap.org/soap/http</value>
+      <value name="transportType">https</value>
+      <record name="operationMap" javaclass="com.wm.util.Values">
+        <value name="">NumberToWords</value>
+        <value name="">NumberToDollars</value>
+      </record>
+      <value name="SOAPProtocol">SOAP 1.1 Protocol</value>
+      <value name="SOAPDirective">ws</value>
+      <Boolean name="useCSQ">false</Boolean>
+    </record>
+    <record javaclass="com.wm.util.Values">
+      <value name="binderName">NumberConversionSoapBinding12</value>
+      <value name="portAddress">https://www.dataaccess.com/webservicesserver/NumberConversion.wso</value>
+      <value name="bindingName">NumberConversionSoapBinding12</value>
+      <value name="bindingStyle">document</value>
+      <value name="bindingUse">literal</value>
+      <value name="bindingType">SOAP</value>
+      <value name="portName">NumberConversionSoap12</value>
+      <value name="portTypeName">NumberConversionSoapType</value>
+      <value name="bindingTransport">http://schemas.xmlsoap.org/soap/http</value>
+      <value name="transportType">https</value>
+      <record name="operationMap" javaclass="com.wm.util.Values">
+        <value name="">NumberToWords</value>
+        <value name="">NumberToDollars</value>
+      </record>
+      <value name="SOAPProtocol">SOAP 1.2 Protocol</value>
+      <value name="SOAPDirective">ws</value>
+      <Boolean name="useCSQ">false</Boolean>
+    </record>
+  </array>
+  <array name="operationList" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="operationName">NumberToWords</value>
+      <value name="serviceName">project.soap.connectors:NumberConversionSoapType_NumberToWords</value>
+      <value name="originalMEPType">MEP_URI_IN_OUT</value>
+      <record name="requestElement" javaclass="com.wm.util.Values">
+        <array name="headers" type="record" depth="1">
+        </array>
+        <record name="body" javaclass="com.wm.util.Values">
+          <value name="name">http://www.dataaccess.com/webservicesserver/:NumberConversionSoapType_NumberToWords_Input</value>
+          <value name="docType">project.soap.docTypes:NumberConversionSoapType_NumberToWords_Input</value>
+          <value name="nsOwner">project.soap.docTypes:NumberConversionSoapType_NumberToWords_Input</value>
+          <number name="nsOwnerType" type="Integer">3</number>
+          <Boolean name="addedByClient">false</Boolean>
+          <null name="originalDocName"/>
+        </record>
+        <array name="faults" type="record" depth="1">
+        </array>
+      </record>
+      <record name="responseElement" javaclass="com.wm.util.Values">
+        <array name="headers" type="record" depth="1">
+        </array>
+        <record name="body" javaclass="com.wm.util.Values">
+          <value name="name">http://www.dataaccess.com/webservicesserver/:NumberConversionSoapType_NumberToWords_Output</value>
+          <value name="docType">project.soap.docTypes:NumberConversionSoapType_NumberToWords_Output</value>
+          <value name="nsOwner">project.soap.docTypes:NumberConversionSoapType_NumberToWords_Output</value>
+          <number name="nsOwnerType" type="Integer">3</number>
+          <Boolean name="addedByClient">false</Boolean>
+          <null name="originalDocName"/>
+        </record>
+        <array name="faults" type="record" depth="1">
+        </array>
+      </record>
+    </record>
+    <record javaclass="com.wm.util.Values">
+      <value name="operationName">NumberToDollars</value>
+      <value name="serviceName">project.soap.connectors:NumberConversionSoapType_NumberToDollars</value>
+      <value name="originalMEPType">MEP_URI_IN_OUT</value>
+      <record name="requestElement" javaclass="com.wm.util.Values">
+        <array name="headers" type="record" depth="1">
+        </array>
+        <record name="body" javaclass="com.wm.util.Values">
+          <value name="name">http://www.dataaccess.com/webservicesserver/:NumberConversionSoapType_NumberToDollars_Input</value>
+          <value name="docType">project.soap.docTypes:NumberConversionSoapType_NumberToDollars_Input</value>
+          <value name="nsOwner">project.soap.docTypes:NumberConversionSoapType_NumberToDollars_Input</value>
+          <number name="nsOwnerType" type="Integer">3</number>
+          <Boolean name="addedByClient">false</Boolean>
+          <null name="originalDocName"/>
+        </record>
+        <array name="faults" type="record" depth="1">
+        </array>
+      </record>
+      <record name="responseElement" javaclass="com.wm.util.Values">
+        <array name="headers" type="record" depth="1">
+        </array>
+        <record name="body" javaclass="com.wm.util.Values">
+          <value name="name">http://www.dataaccess.com/webservicesserver/:NumberConversionSoapType_NumberToDollars_Output</value>
+          <value name="docType">project.soap.docTypes:NumberConversionSoapType_NumberToDollars_Output</value>
+          <value name="nsOwner">project.soap.docTypes:NumberConversionSoapType_NumberToDollars_Output</value>
+          <number name="nsOwnerType" type="Integer">3</number>
+          <Boolean name="addedByClient">false</Boolean>
+          <null name="originalDocName"/>
+        </record>
+        <array name="faults" type="record" depth="1">
+        </array>
+      </record>
+    </record>
+  </array>
+  <record name="namespaces" javaclass="com.wm.util.Values">
+    <value name="">http://schemas.xmlsoap.org/wsdl/</value>
+    <value name="tns">http://www.dataaccess.com/webservicesserver/</value>
+    <value name="soap12">http://schemas.xmlsoap.org/wsdl/soap12/</value>
+    <value name="xs">http://www.w3.org/2001/XMLSchema</value>
+    <value name="soap">http://schemas.xmlsoap.org/wsdl/soap/</value>
+  </record>
+  <Boolean name="HeadersInPipelineEnabled">false</Boolean>
+  <Boolean name="validateSOAPResponse">true</Boolean>
+  <Boolean name="validateSchemaUsingXerces">true</Boolean>
+  <Boolean name="enableCompatibility">false</Boolean>
+  <Boolean name="omitXSDAny">true</Boolean>
+  <array name="policyIds" type="value" depth="1">
+  </array>
+  <record name="userDefinedURIReferencePrefixes" javaclass="com.wm.util.Values">
+    <value name="http://www.dataaccess.com/webservicesserver/">tns</value>
+  </record>
+  <Boolean name="registerDoctypes">true</Boolean>
+  <Boolean name="allTypes">false</Boolean>
+  <Boolean name="generateXOPObjectForBase64Binary">false</Boolean>
+  <value name="originURI">https://www.dataaccess.com/webservicesserver/NumberConversion.wso?WSDL</value>
+  <value name="modifiable">false</value>
+  <value name="externalServiceName">{http://www.dataaccess.com/webservicesserver/}NumberConversion</value>
+  <array name="policyAttachmentList" type="record" depth="1">
+  </array>
+  <Boolean name="filterLoginCredentials">false</Boolean>
+</Values>
